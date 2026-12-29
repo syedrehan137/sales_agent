@@ -1,0 +1,16 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_01_catalog_and_grounding (test_acceptance.Acceptance.test_01_catalog_and_grounding) ... ok
+test_02_journey_dedupe_quote_approval (test_acceptance.Acceptance.test_02_journey_dedupe_quote_approval) ... ok
+test_03_decline_optout_due (test_acceptance.Acceptance.test_03_decline_optout_due) ... ok
+test_04_stale_quote (test_acceptance.Acceptance.test_04_stale_quote) ... ok
+test_05_permissions_and_injection (test_acceptance.Acceptance.test_05_permissions_and_injection) ... ok
+test_06_provider_failure (test_acceptance.Acceptance.test_06_provider_failure) ... ok
+test_07_openai_tool_protocol (test_acceptance.Acceptance.test_07_openai_tool_protocol) ... ok
+test_08_document_reindex (test_acceptance.Acceptance.test_08_document_reindex) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.467s
+
+OK
+Curated deterministic grounding checks: 7/7; elapsed 0.020s
